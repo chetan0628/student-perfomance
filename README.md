@@ -320,19 +320,6 @@ Most students fall into the medium-to-high attendance category, with a smaller g
 - [ ] Add **unit tests** with `pytest` for each pipeline stage
 - [ ] Connect to **Kaggle API** for automated dataset refresh
 
----
 
-## Author
-
-**Pooja Challa**  
- 
-🔗 [LinkedIn](www.linkedin.com/in/poojachalla) | [GitHub](https://github.com/poojachalla-dev) | 
----
-
-## License
-
-Dataset credit: [UCI Machine Learning Repository](https://archive.ics.uci.edu/ml/datasets/Student+Performance) — P. Cortez and A. Silva, 2008.
-
----
 
 > *Built as a portfolio project to demonstrate end-to-end data engineering skills across ingestion, storage, transformation, streaming, and visualization.*
